@@ -1,0 +1,23 @@
+不用装后端，在当前聊天窗口就能 @ 另一位助手，回到原会话追问，或只把你选中的那版交给下一位。
+
+解压后，按你平时聊天的地方选一种。
+
+① 本地项目助手（Codex、Claude Code、Antigravity、Cursor、Windsurf 等）
+保留完整的 project-agent-handoff 文件夹，拖进任务对话，或告诉助手文件夹路径。复制发送下一行。
+请先读 project-agent-handoff 里的 SKILL.md，按我的工具和任务配好，跑一单给我看。
+
+② 网页或桌面聊天（ChatGPT、Claude、DeepSeek、Kimi、豆包等）
+拖不进文件夹就打开 project-agent-handoff/SKILL.md，全选复制到对话里，附上任务和想怎么分工。
+不能自动转交时，按提示把消息贴到对方窗口，再把回复原文贴回来。
+
+③ 自建工作台或已有多助手系统
+把完整文件夹放进项目，让主助手读其中的 SKILL.md、references/environment.md 和 references/setup.md，接上现有接口。
+
+比如你把一位助手叫作“审美”
+你说　@审美来看看第二版
+收到　审美的回复原文
+追问　@审美 标题再短一点
+选定　按审美第二版改
+
+输入 @ 弹出文件选择框，就说“请转给审美，看看第二版”。
+使用自己的账号和额度。不要发送密码、密钥、聊天记录或未经允许的资料。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "按我的环境搭好协作"
+  short_description: "让助手识别现有工作环境，配好点名、原会话续问和选稿交接，试跑一单"
+  default_prompt: "用 $project-agent-handoff 按我的工具和任务配好，跑一单给我看。"

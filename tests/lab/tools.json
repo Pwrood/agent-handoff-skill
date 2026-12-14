@@ -1,0 +1,1 @@
+{"result":{"tools":[{"name":"lodge","description":"dispatch a prompt to a named worker","inputSchema":{"properties":{"alias":{},"engine":{},"lane":{}}}},{"name":"collect","description":"read final output and conversation reference by job number","inputSchema":{"properties":{"number":{}}}},{"name":"misc","description":"unclassified capability","inputSchema":{}}]}}
